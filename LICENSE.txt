@@ -1,0 +1,6 @@
+Tradução PT-BR de fã de D1AL-ogue
+
+- A tradução pode ser usada e compartilhada gratuitamente, sem fins lucrativos. Venda e monetização são proibidas.
+- O código-fonte do instalador (pasta fonte/ dentro do zip da release) é distribuído sob a licença MIT.
+- O jogo, seus textos, nomes e artes pertencem aos seus donos (CherryPicker / Jungle Game Lab). Esta tradução é obra derivada de fã, sem ligação oficial, e não distribui nenhum arquivo do jogo.
+- Detentor de direitos que queira a remoção: abra uma issue no repositório.
